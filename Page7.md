@@ -1,0 +1,1 @@
+![Image of page7](https://github.com/AlexanderRunge/Studieteknik/blob/main/page7.png?raw=true)
