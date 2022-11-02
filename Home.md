@@ -10,3 +10,13 @@
 * [Paragraphs](https://github.com/AlexanderRunge/Studieteknik/wiki/Page7)
 
 [My board](https://github.com/users/AlexanderRunge/projects/1/views/1)
+
+### Softwareudviklingsmodel
+* Den første opgave, kan der bruges vandfaldsmodellen
+* Den anden opgave, kan der bruges agile
+* Den tredje opgave, kan der også bruges agile
+
+### User story
+* Hvis du gerne vil kunne søge efter et fag, skal du:
+* Klikke på 1, for at komme til søge maskinen
+* Skrive det fag du vil søge efter (f.eks. studieteknik)
