@@ -1,0 +1,1 @@
+![Mockup](https://github.com/AlexanderRunge/Studieteknik/blob/main/mockup.png?raw=true)
