@@ -1,0 +1,1 @@
+![wireframe](https://github.com/AlexanderRunge/Studieteknik/blob/main/wireframe.png?raw=true)
