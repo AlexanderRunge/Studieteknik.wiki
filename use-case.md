@@ -1,0 +1,2 @@
+![Image of use case](https://github.com/AlexanderRunge/Studieteknik/blob/main/use-case.png?raw=true)
+![Image of use case beskrivelse](https://github.com/AlexanderRunge/Studieteknik/blob/main/use-case-beskrivelse.png?raw=true)
