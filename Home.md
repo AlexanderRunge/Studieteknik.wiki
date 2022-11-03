@@ -22,3 +22,7 @@
 * Skrive det fag du vil søge efter (f.eks. studieteknik)
 
 [Use case](https://github.com/AlexanderRunge/Studieteknik/wiki/use-case)
+
+### Design
+* [Wireframe]()
+* [Mockup]()
