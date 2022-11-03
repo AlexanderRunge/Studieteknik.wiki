@@ -20,3 +20,5 @@
 * Hvis du gerne vil kunne søge efter et fag, skal du:
 * Klikke på 1, for at komme til søge maskinen
 * Skrive det fag du vil søge efter (f.eks. studieteknik)
+
+[Use case](https://github.com/AlexanderRunge/Studieteknik/wiki/use-case)
