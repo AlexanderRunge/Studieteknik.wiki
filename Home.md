@@ -24,5 +24,5 @@
 [Use case](https://github.com/AlexanderRunge/Studieteknik/wiki/use-case)
 
 ### Design
-* [Wireframe]()
-* [Mockup]()
+* [Wireframe](https://github.com/AlexanderRunge/Studieteknik/wiki/Wireframe)
+* [Mockup](https://github.com/AlexanderRunge/Studieteknik/wiki/Mockup)
